@@ -26,9 +26,9 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "25"
+          java-version: "27"
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "9.1.0"
+          gradle-version: "9.9.4"
       - name: Publish to GitHub Packages
         run: gradle --no-daemon --max-workers=1 -PtavallVersion="$TAVALL_VERSION" clean check publish
